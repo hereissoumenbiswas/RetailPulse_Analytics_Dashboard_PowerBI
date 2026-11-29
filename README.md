@@ -120,7 +120,7 @@ Created a separate Date table in Power BI using the date range of the sales data
 - Sorted Month by Month No to maintain the correct month order.
 - Sorted Weekday by Weekday No to maintain the correct weekday order.
 - Marked the table as a Date table.
-- Created a relationship between the Date table and the Sales table using their date columns.
+- Established a relationship between the Date table and the Sales table using their respective date columns.
 
 **Result:** The Date table enables consistent filtering and analysis of sales by year, quarter, month, and weekday.
 
