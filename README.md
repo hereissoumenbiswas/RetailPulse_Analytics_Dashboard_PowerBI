@@ -101,7 +101,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 **Purpose:** Enabled time-based sales analysis and consistent date filtering across all dashboard pages.
 
 **What I did:**
-Created a separate Date table in Power BI based on the date range of the sales data.
+Created a separate Date table in Power BI using the date range of the sales data.
 
 **Columns Created:**
 
