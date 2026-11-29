@@ -44,7 +44,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 
 ### Step 1: Load the two CSV files
 
-**Problem:** The dates appeared in an unexpected format in the preview, such as `12-01-2009`.
+**Problem:** The dates were displayed in an unexpected format in the preview, such as `12-01-2009`.
 
 **Fix:** Fixed in Step 2.
 
