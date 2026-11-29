@@ -76,7 +76,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 
 **Problem:** The formula failed because it referenced a non-existent column.
 
-**How I solved it:**  Always verify the actual column names in Power Query before writing formulas.
+**How I solved it:** Always check the actual column names in Power Query before writing formulas.
 
 ### Step 6: Add Extra Columns
 
