@@ -206,7 +206,7 @@ Created a 10-page interactive Power BI report to help users understand business 
 ## Author
 
 **Soumen Biswas**
-(Data Science graduate)
+(Data Science graduate, Data Science and Analytics Intern at Zidio Development)
 
 Developed as part of a data science and analytics internship project with Zidio Development.
 
