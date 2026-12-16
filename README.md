@@ -12,7 +12,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 
 **Business Objectives of the Dashboard**
 
-1. Track performance: monitor revenue, orders, average order value, estimated profit and margin, with month-over-month growth and seasonal patterns.
+1. Track performance: Monitor revenue, total orders, average order value (AOV), estimated profit, and profit margin, while analysing month-over-month growth and seasonal trends.
 2. Find the best and worst products: rank products by net revenue (after returns), leaving out non-product items such as postage and manual entries.
 3. Know the customers: group customers by recency and number of orders (Champions, Loyal, New / Recent, At Risk, Lost), so the business can reward loyal customers and win back those at risk.
 4. Understand markets: show which countries bring revenue and how dependent the business is on the United Kingdom.
