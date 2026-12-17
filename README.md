@@ -191,7 +191,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 - Cross-filtering between visuals.
 - Interactive KPI cards and charts.
 - Chart tooltips and page navigation.
-- Consistent dashboard theme and layout.
+- Maintained a consistent theme and layout across all dashboard pages.
 
 ### Problems & Fixes
 - **Top 10 filter issue:** Used Top N filters to show the best-performing products.
