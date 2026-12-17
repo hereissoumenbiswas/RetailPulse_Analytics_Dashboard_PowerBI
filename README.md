@@ -190,7 +190,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 - Year, Quarter, Month, and Country slicers.
 - Cross-filtering between visuals.
 - Interactive KPI cards and charts.
-- Chart tooltips and page navigation.
+- Added chart tooltips and page navigation for easy use.
 - Maintained a consistent theme and layout across all dashboard pages.
 
 ### Problems & Fixes
