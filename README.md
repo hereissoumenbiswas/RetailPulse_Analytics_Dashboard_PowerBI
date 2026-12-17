@@ -187,7 +187,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 | 10 | Sales Returns & Adjustments |
 
 ### Interactive Features
-- Year, Quarter, Month, and Country slicers.
+- Added Year, Quarter, Month, and Country slicers for filtering data.
 - Enabled cross-filtering between visuals for interactive analysis.
 - Created interactive KPI cards and charts.
 - Added chart tooltips and page navigation for easy use.
