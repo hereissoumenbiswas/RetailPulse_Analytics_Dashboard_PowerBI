@@ -197,7 +197,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 - **Top 10 filter issue:** Used Top N filters to show the best-performing products.
 - **Non-product entries:** Used `Item_Type` to remove non-product items from product analysis.
 - **Cancelled orders affecting revenue:** Used `Net Revenue` to include the impact of returns in revenue calculations.
-- **Incorrect transaction-type values:** Used a revenue measure without setting a fixed Sale filter.
+- **Incorrect transaction-type values:** Created a revenue measure without applying a fixed Sale filter.
 
 ### Outcome
 Built a 10-page interactive Power BI dashboard with KPIs, charts, slicers, and cross-filtering to analyse business performance.
