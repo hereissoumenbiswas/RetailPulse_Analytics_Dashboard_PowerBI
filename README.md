@@ -123,7 +123,7 @@ Created a separate Date table in Power BI using the date range of the sales data
 
 **Result:** The Date table enables consistent filtering and analysis of sales by year, quarter, month, and weekday.
 
-### Step 8: Create the Customer Table
+### Step 8: Create a Customer Table.
 
 **Purpose:** To create a separate list of unique, identified customers for customer-level analysis.
 
