@@ -194,7 +194,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 - Maintained a consistent theme and layout across all dashboard pages.
 
 ### Problems & Fixes
-- **Top 10 filter issue:** Used Top N filters to show the best-performing products.
+- **Top 10 filter issue:** Applied Top N filters to display the top-performing products.
 - **Non-product entries:** Used `Item_Type` to remove non-product items from product analysis.
 - **Cancelled orders affecting revenue:** Used `Net Revenue` to include the impact of returns in revenue calculations.
 - **Incorrect transaction-type values:** Created a revenue measure without applying a fixed Sale filter.
