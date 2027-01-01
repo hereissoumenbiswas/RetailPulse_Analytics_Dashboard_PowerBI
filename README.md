@@ -89,7 +89,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 7. Customer_Known
 8. Item_Type
 
-**Purpose:** These columns support transaction classification, date analysis, revenue and estimated profit calculations, hourly analysis, customer identification, and product filtering.
+**Purpose:** These columns help classify transactions, analyse dates and hours, calculate revenue and estimated profit, identify customers, and filter products.
 
 **Problem:** The Transaction_Type column initially returned errors because the formula referenced an incorrect column name. The Hour column was also missing.
 
