@@ -140,7 +140,7 @@ Created a separate Customers table in Power BI using customer data from the Sale
 | `Last_Purchase` | Stores the date of the customer's most recent purchase. |
 | `Orders` | Represents the total number of orders placed by each customer. |
 | `Recency_Days` | Calculates the number of days since the customer's last purchase. |
-| `Segment` | Categorizes customers into different segments based on their purchasing behavior. |
+| `Segment` | Groups customers into different segments based on how they purchase. |
 
 ## Step 9: Create DAX Measures
 
