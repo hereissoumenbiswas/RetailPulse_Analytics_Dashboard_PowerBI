@@ -200,7 +200,7 @@ Created 10 interactive dashboard pages to analyze sales, customers, products, co
 - **Incorrect transaction-type values:** Created a revenue measure without applying a fixed Sale filter.
 
 ### Outcome
-Built a 10-page interactive Power BI dashboard with KPIs, charts, slicers, and cross-filtering to analyse business performance.
+Created a 10-page interactive Power BI dashboard using KPIs, charts, and slicers to analyse business performance.
 
 ## Author
 
