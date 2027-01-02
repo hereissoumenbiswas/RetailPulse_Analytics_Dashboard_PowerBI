@@ -55,7 +55,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 
 ### Step 3: Combine both files into a single file.
 
-**Problem:** Append combined File 2 with File 1, but removing the automatic Changed Type step changed the other columns back to text.
+**Problem:** Appended File 2 to File 1, but removing the automatic Changed Type step caused other columns to revert to text format.
 
 **Fix:** Used Append Queries as New, renamed the resulting query to `Sales`, and reassigned the data types.
 
