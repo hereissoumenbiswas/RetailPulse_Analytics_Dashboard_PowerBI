@@ -17,7 +17,7 @@ A retailer records thousands of sales every month, but the raw data doesn't show
 3. Know the customers: Grouped customers into segments (Champions, Loyal, New/Recent, At Risk, and Lost) based on their last purchase and order frequency to identify loyal customers and target those at risk.
 4. Understand markets: Showed revenue by country and measured the business's dependence on the United Kingdom.
 5. Control returns: Calculated total returned value, return rate, and net revenue after returns.
-6. Plan timing: Identify the busiest months and quarters to help the business plan staffing, manage inventory, and schedule promotional activities.
+6. Plan timing: Identified the busiest months and quarters to help plan staffing, manage inventory, and schedule promotions.
 
 ## Data
 
